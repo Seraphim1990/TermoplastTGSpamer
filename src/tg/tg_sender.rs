@@ -7,8 +7,8 @@ use tracing::{error, warn};
 
 const MAX_ATTEMPTS: u32 = 5;
 
-const TG_TOKEN: &str = "9087766960:AAEzGEzZ5S3NjqsBRe3HA7ugdTQ4cJpZVEM";
-const TG_CHAT_ID: &str = "-1005776930169";
+const TG_TOKEN: &str = "";
+const TG_CHAT_ID: &str = "";
 
 
 #[derive(Debug, Clone)]
